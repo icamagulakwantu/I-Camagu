@@ -6,7 +6,9 @@ import {
 } from './skuVisibility.js';
 
 describe('retail price freshness', () => {
-  const now = Date.parse('2026-10-27T12:00:00.000Z');
+  // toPublicSku checks freshness against the real clock, so the fixture is
+  // dated relative to today.
+  const now = Date.now();
   const current = {
     id: 'sku-1',
     retailPriceZAR: '100.00',
